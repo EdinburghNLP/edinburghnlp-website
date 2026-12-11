@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<header class="page-header">
+  <h1>{{ page.title | escape }}</h1>
+  <nav class="section-nav" aria-label="People sections">
+    {% for group in page.groups %}
+      <a href="#{{ group.title | slugify }}">{{ group.title | escape }}</a>
+    {% endfor %}
+  </nav>
+</header>
+{{ content }}
+{% assign local_images = site.static_files | where_exp: "file", "file.path contains '/people/img/'" | map: "path" %}
+{% for group in page.groups %}
+  <section class="people-section" aria-labelledby="{{ group.title | slugify }}">
+    <h2 id="{{ group.title | slugify }}">{{ group.title | escape }}</h2>
+    <ul class="people-grid">
+      {% for person in group.people %}
+        <li class="person">
+          {% if person.image %}
+            {% assign local_image = '/people/img/' | append: person.image %}
+            {% if local_images contains local_image %}
+              <img class="portrait" src="{% include local-url.html path=local_image %}" alt="" width="128" height="128" loading="lazy" decoding="async">
+            {% else %}
+              <img class="portrait" src="{{ person.image_source | escape }}" alt="" width="128" height="128" loading="lazy" decoding="async">
+            {% endif %}
+          {% else %}
+            {% assign words = person.name | split: ' ' %}
+            {% assign last_word = words | last %}
+            <span class="portrait initials" aria-hidden="true">{{ person.name | slice: 0 }}{{ last_word | slice: 0 }}</span>
+          {% endif %}
+          <div>
+            <h3>{% if person.homepage %}<a href="{{ person.homepage | escape }}">{{ person.name | escape }}</a>{% else %}{{ person.name | escape }}{% endif %}</h3>
+            {% if person.details %}<p>{{ person.details | escape }}</p>{% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

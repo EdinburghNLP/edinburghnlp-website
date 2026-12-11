@@ -1,0 +1,17 @@
+title: EdinburghNLP
+description: Natural Language Processing at the University of Edinburgh
+lang: en-GB
+markdown: kramdown
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - portrait-download-report.csv
+  - scripts
+navigation:
+  - title: About
+    url: /
+  - title: People
+    url: /people/
+  - title: Publications
+    url: /publications/

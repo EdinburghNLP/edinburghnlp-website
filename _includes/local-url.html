@@ -1,0 +1,13 @@
+{%- assign current_segments = page.url | split: '/' -%}
+{%- for segment in current_segments -%}
+  {%- unless forloop.first -%}
+    {%- if forloop.last -%}
+      {%- assign page_suffix = page.url | slice: -1 -%}
+      {%- unless page_suffix == '/' -%}{%- continue -%}{%- endunless -%}
+    {%- endif -%}
+    ../
+  {%- endunless -%}
+{%- endfor -%}
+{{- include.path | remove_first: '/' -}}
+{%- assign target_suffix = include.path | slice: -1 -%}
+{%- if target_suffix == '/' -%}index.html{%- endif -%}

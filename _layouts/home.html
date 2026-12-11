@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<header class="page-header">
+  <h1 class="visually-hidden">{{ site.title | escape }}</h1>
+  {% assign group_photo = site.static_files | where: "path", page.group_photo | first %}
+  {% if group_photo %}
+    <figure class="group-photo">
+      <img src="{% include local-url.html path=group_photo.path %}" alt="Members of the EdinburghNLP group">
+    </figure>
+  {% endif %}
+</header>
+<div class="prose home-copy">
+  {{ content }}
+</div>
