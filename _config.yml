@@ -6,6 +6,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - _site.zip
   - portrait-download-report.csv
   - scripts
 navigation:

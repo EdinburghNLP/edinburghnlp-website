@@ -1,0 +1,36 @@
+name: Build Jekyll site
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+
+      - name: Build site
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --destination _site
+
+      - name: Create and verify site archive
+        run: |
+          zip -qr _site.zip _site
+          unzip -tq _site.zip
+
+      - name: Upload site archive
+        uses: actions/upload-artifact@v7
+        with:
+          path: _site.zip
+          archive: false
+          if-no-files-found: error
