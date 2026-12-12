@@ -149,11 +149,6 @@ groups:
     details: 'Supervisors: Pasquale Minervini, Ivan Titov'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/xiaotang_profile-975x975.jpg
     image: xdu.jpg
-  - name: Matus Falis
-    details: 'Supervisor: Beatrice Alex, Lexi Birch'
-    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2021/05/mfalis_headshot_Matus-Falis-413x413.jpg
-    image: mfalis.jpg
-    homepage: https://modr00cka.github.io/
   - name: Alex Gurung
     details: 'Supervisor: Mirella Lapata'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/profile_pic-scaled-975x975.jpg
@@ -197,11 +192,6 @@ groups:
     details: 'Supervisors: Tiejun Ma, Sotirios Sabanis'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.11.45 PM-1.png
     image: sli.png
-  - name: Tianyi Li
-    details: 'Supervisor: Mark Steedman'
-    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2021/02/IMG_2049_Tianyi-Li-975x975.jpg
-    image: tli.jpg
-    homepage: https://teddy-li.github.io/
   - name: Nickil Maveli
     details: 'Supervisors: Shay Cohen, Antonio Vergari'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/nickil21_pic.png
@@ -445,6 +435,10 @@ groups:
     image: aeshky.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/aciel_eshky.jpg
     homepage: https://aeshky.github.io/
+  - name: Matus Falis
+    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2021/05/mfalis_headshot_Matus-Falis-413x413.jpg
+    image: mfalis.jpg
+    homepage: https://modr00cka.github.io/
   - name: Federico Fancellu
     image: ffancellu.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/08/ffancellu-640x640.jpg
@@ -588,6 +582,10 @@ groups:
   - name: Bowen Li
     image: bli.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/08/bli-100x100.jpg
+  - name: Tianyi Li
+    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2021/02/IMG_2049_Tianyi-Li-975x975.jpg
+    image: tli.jpg
+    homepage: https://teddy-li.github.io/
   - name: Jiangming Liu
     image: jliu.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/08/jliu-511x510.jpg
