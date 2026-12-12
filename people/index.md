@@ -11,6 +11,7 @@ groups:
     image: eallaway.png
     homepage: https://emilyallaway.github.io/
   - name: Lexi Birch
+    details: NLP and ML applied to finance and multilingual applications with particular interest in ethics, safety and efficiency.
     image: lbirch.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2019/11/Alexandra_Birch-199x199.jpg
     homepage: https://lexibirch.github.io/
