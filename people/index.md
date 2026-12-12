@@ -100,7 +100,7 @@ groups:
     image: bwebber.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/07/bonnie_webber.jpg
     homepage: https://homepages.inf.ed.ac.uk/bonnie/
-- title: Research staff
+- title: Research Staff
   people:
   - name: Xue Li
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.11.45 PM-3.png
