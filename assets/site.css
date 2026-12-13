@@ -43,6 +43,7 @@ h3 { font-size: 1.05rem; margin: 0; }
 .person { display: flex; align-items: flex-start; gap: .95rem; padding: 1rem; border: 1px solid var(--line); border-radius: .75rem; background: white; }
 .person p { font-size: .925rem; line-height: 1.5; color: var(--muted); margin: .35rem 0 0; }
 .portrait { width: 4.4rem; height: 4.4rem; flex: 0 0 4.4rem; object-fit: cover; border-radius: 50%; background: #e4eeef; }
+.portrait[src$="/powoicho.jpg"] { object-position: center top; }
 .initials { display: grid; place-items: center; color: #235756; font-weight: 650; }
 .site-footer { background: var(--footer); color: white; padding-block: 2.4rem; }
 .site-footer a { color: #ceefee; }

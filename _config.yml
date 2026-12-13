@@ -10,6 +10,9 @@ exclude:
   - portrait-download-report.csv
   - new-students.xlsx
   - new-students-left.xlsx
+  - new-students.csv
+  - postdocs.csv
+  - postdoctoral-researchers.csv
   - scripts
 navigation:
   - title: About
