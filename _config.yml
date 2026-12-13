@@ -8,6 +8,9 @@ exclude:
   - README.md
   - _site.zip
   - portrait-download-report.csv
+  - new-students.csv
+  - postdocs.csv
+  - postdoctoral-researchers.csv
   - scripts
 navigation:
   - title: About

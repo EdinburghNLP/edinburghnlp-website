@@ -102,24 +102,45 @@ groups:
     homepage: https://homepages.inf.ed.ac.uk/bonnie/
 - title: Research Staff
   people:
+  - name: Yousef Alhessi
+    image: yalhessi.jpg
+    image_source: https://yalhessi.github.io/images/profile-picture-yousef.jpg
+    homepage: https://yalhessi.github.io/
+  - name: Iñigo Alonso
+    image: ialonso.jpg
+    image_source: https://alonsoapp.me/me_main.webp
+    homepage: https://alonsoapp.me/
+  - name: Yusuf Mücahit Çetinkaya
+    image: ycetinkaya.jpg
+    image_source: https://smash.inf.ed.ac.uk/author/yusuf-mucahit-cetinkaya/avatar_hu_2671e815c1502e2d.png
+    homepage: https://smash.inf.ed.ac.uk/author/yusuf-mucahit-cetinkaya/
+  - name: Cyrus Wai-Chung Kwan
+    image: ckwan.jpg
+    image_source: https://kwanwaichung.github.io/images/personal_pic.png
+    homepage: https://kwanwaichung.github.io/
+  - name: Miao Li
+    image: mli.jpg
+    image_source: https://oaimli.github.io/pics/ava.png
+    homepage: https://oaimli.github.io/
   - name: Xue Li
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.11.45 PM-3.png
     image: xli.png
-  - name: Antonio Valerio Miceli-Barone
-    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.15.03 PM-2-446x446.png
-    image: amiceli-barone.png
   - name: Louis Mahon
-    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.15.03 PM-2-446x446.png
-    image: lmahon.png
+    image: lmahon.jpg
+    image_source: https://lou1sm.github.io/louismahonville/headshot.jpg
     homepage: https://www.research.ed.ac.uk/en/persons/louis-mahon/
-  - name: Laura Perez
-    image: lperez.jpg
-    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/08/lperez-114x114.jpg
-    homepage: https://homepages.inf.ed.ac.uk/lperez/
+  - name: Chuan Meng
+    image: cmeng.jpg
+    image_source: https://chuanmeng.github.io/images/profile.png
+    homepage: https://chuanmeng.github.io/
   - name: Leonardo Ranaldi
-    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.15.03 PM-2-446x446.png
-    image: lranaldi.png
+    image: lranaldi.jpg
+    image_source: https://leonardo-ranaldi.github.io/images/img.jpeg
     homepage: https://leonardo-ranaldi.github.io/
+  - name: Rohit Saxena
+    image: rsaxena.jpg
+    image_source: https://saxenarohit.github.io/assets/rohit-saxena.jpg
+    homepage: https://saxenarohit.github.io/
 - title: Students
   people:
   - name: Zahra Bokaee
@@ -202,6 +223,11 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/bio_photo-975x975.jpg
     image: pnawrot.jpg
     homepage: https://pnawrot.com/
+  - name: Paul Owoicho
+    details: 'Supervisor: Jeff Dalton'
+    image_source: https://grilllab.ai/assets/img/Paul_Owoicho.jpg
+    image: powoicho.jpg
+    homepage: https://www.linkedin.com/in/paulowoicho/
   - name: Argyrios Papoudakis
     details: 'Supervisor: Frank Keller'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/11_ap-396x396.jpg
@@ -237,11 +263,6 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/IMG_1840-975x975.jpeg
     image: asanchez.jpeg
     homepage: https://ariadnasc.github.io/
-  - name: Rohit Saxena
-    details: 'Supervisor: Frank Keller'
-    image: rsaxena.jpg
-    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2020/02/rsaxena.jpg
-    homepage: https://saxenarohit.github.io/
   - name: Mengyu Wang
     details: 'Supervisors: Tiejun Ma, Shay Cohen'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.15.03 PM-2-446x446.png
@@ -490,7 +511,8 @@ groups:
     homepage: https://seraphinatarrant.github.io/
   - name: Liane Guillou
     image: lguillou.jpg
-    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/woman.jpg
+    image_source: https://sites.google.com/sitesv-images-rt/APXyLQcns9lrqG2xHngKwEotxQiBiebIL1ID1kZ30iB2aTXr5Mjq-ZUwYwwre-NOLHHWCFaJvqYZoE1yEWf-0P6aoonak1p8St7eCwNCeSbMVeRuJqnNI5_XakWfRl5R-ZKsZLEAW9E0MrHCypDLZjuWa8MQKQpvMJr-9XwfvncXHDVNHZ8vi8mUGlvkmg39dIHd4AHnoVDJY-_bTF0TL6s=w1280
+    homepage: https://sites.google.com/site/lianeguillou/biography
   - name: Andreas Grivas
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2021/10/andreasgrivas_Andreas-Grivas-975x975.jpg
     image: agrivas.jpg
@@ -641,6 +663,9 @@ groups:
     image: amcleod.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/08/amleod-96x96.jpg
     homepage: https://apmcleod.github.io/
+  - name: Antonio Valerio Miceli-Barone
+    image: amiceli-barone.jpg
+    image_source: https://cohort.inf.ed.ac.uk/img/people/amiceli.jpg
   - name: Sean J. Moran
     image: smoran.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/sjm-960x960.jpg
@@ -682,6 +707,10 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.11.45 PM-3.png
     image: ppapalampidi.png
     homepage: https://ppapalampidi.github.io/
+  - name: Laura Perez-Beltrachini
+    image: lperez-beltrachini.jpg
+    image_source: https://homepages.inf.ed.ac.uk/lperez/images/LauraPerezBeltrachini-s.jpg
+    homepage: https://homepages.inf.ed.ac.uk/lperez/
   - name: Ratish Puduppully
     image: rpuduppully.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/man.jpg
