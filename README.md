@@ -1,4 +1,4 @@
-# EdinburghNLP Jekyll template
+# EdinburghNLP Jekyll template (2026)
 
 Install the Ruby dependencies with `bundle install`, then preview with `bundle exec jekyll serve`. Run `bundle exec jekyll build` to generate the static site in `_site/`.
 
