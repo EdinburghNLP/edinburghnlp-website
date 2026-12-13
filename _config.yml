@@ -8,6 +8,8 @@ exclude:
   - README.md
   - _site.zip
   - portrait-download-report.csv
+  - new-students.xlsx
+  - new-students-left.xlsx
   - scripts
 navigation:
   - title: About

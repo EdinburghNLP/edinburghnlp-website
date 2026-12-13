@@ -122,6 +122,9 @@ groups:
     homepage: https://leonardo-ranaldi.github.io/
 - title: Students
   people:
+  - name: Tom Bidewell
+    details: 'Supervisors: Björn Ross, Clare Llewellyn'
+    homepage: https://responsiblenlp.org/students/tom-bidewell/
   - name: Zahra Bokaee
     details: 'Supervisors: Walid Magdy, Bonnie Webber'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/avatar_hu16aaf80e72196832e67eb3692ae080e2_5022904_270x270_fill_q75_lanczos_center.jpg
@@ -136,10 +139,22 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2021/10/sandrine.jpeg
     image: schausson.jpeg
     homepage: https://smash.inf.ed.ac.uk/author/sandrine-chausson/
+  - name: Alison Chi
+    details: 'Supervisors: Emily Allaway, Hannah Rohde'
+    homepage: https://alisonhc.github.io/
   - name: Artemis Deligianni
     details: 'Supervisors: Zachary Horne, Martin Pickering'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.11.45 PM-2.png
     image: adeligianni.png
+  - name: Chenxin Diao
+    details: 'Supervisor: Emily Allaway'
+    homepage: https://cxdiao.com/
+  - name: Gustavo Cilleruelo Calderón
+    details: 'Supervisors: Emily Allaway, Lexi Birch'
+    homepage: https://gustavocilleruelo.com/
+  - name: Cyndie Demeocq
+    details: 'Supervisors: Björn Ross, Alex Taylor'
+    homepage: https://responsiblenlp.org/students/cyndie-demeocq/
   - name: Radina Dobreva
     details: 'Supervisor: Lexi Birch'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/woman.jpg
@@ -179,11 +194,17 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/黄泽宇-975x975.jpg
     image: zhuang.jpg
     homepage: https://zeroyuhuang.github.io/
+  - name: Zhicheng Hui
+    details: 'Supervisors: Wenda Li, Luo Mai'
+    homepage: https://zhichenghui.github.io/
   - name: Vivek Iyer
     details: 'Supervisors: Alexandra Birch, Jeff Pan'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/VivekIyer-975x975.jpg
     image: viyer.jpg
     homepage: https://remorax.github.io/
+  - name: Artie Khovanov
+    details: 'Supervisors: Paul Jackson, Wenda Li'
+    homepage: https://wenda302.github.io/people/
   - name: Oli Danyi Liu
     details: 'Supervisor: Sharon Goldwater'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2021/10/DSC04405-2_Liu-Oli-975x975.jpg
@@ -192,6 +213,9 @@ groups:
     details: 'Supervisors: Tiejun Ma, Sotirios Sabanis'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.11.45 PM-1.png
     image: sli.png
+  - name: Yiqun Liu
+    details: 'Supervisors: David Aspinall, Wenda Li'
+    homepage: https://wenda302.github.io/people/
   - name: Nickil Maveli
     details: 'Supervisors: Shay Cohen, Antonio Vergari'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/nickil21_pic.png
@@ -202,11 +226,20 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/bio_photo-975x975.jpg
     image: pnawrot.jpg
     homepage: https://pnawrot.com/
+  - name: Max Norris
+    details: 'Supervisors: Sahan Bulathwela, Kobi Gal'
+    homepage: https://maxonorris.com/
+  - name: Mugdha Pandya
+    details: 'Supervisors: Björn Ross, Zeerak Talat'
+    homepage: https://responsiblenlp.org/students/mugdha-pandya/
   - name: Argyrios Papoudakis
     details: 'Supervisor: Frank Keller'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/11_ap-396x396.jpg
     image: apapoudakis.jpg
     homepage: https://apapoudakis.github.io/
+  - name: Xingzhi Qi
+    details: 'Supervisors: Wenda Li, David Aspinall'
+    homepage: https://www.dennyqi.com/
   - name: Shiwen Qin
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/idphoto-975x975.png
     image: sqin.png
@@ -222,7 +255,7 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/AR.jpg
     image: aross.jpg
     homepage: https://alice-ross.github.io/
-  - name: Guillem Ramirez
+  - name: Guillem Ramirez Santos
     details: 'Supervisors: Ivan Titov, Alexandra Birch'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/09_grs-396x396.jpg
     image: gramirez.jpg
@@ -232,6 +265,9 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/1575443907815.jpeg
     image: mrizvi.jpeg
     homepage: https://mohdsanadzakirizvi.github.io/
+  - name: Jacquie Rowe
+    details: 'Supervisors: Lexi Birch, Shannon Vallor'
+    homepage: https://responsiblenlp.org/students/jacqueline-rowe/
   - name: Ariadna Sanchez
     details: 'Supervisors: Simon King, Korin Richmond'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/IMG_1840-975x975.jpeg
@@ -242,6 +278,18 @@ groups:
     image: rsaxena.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2020/02/rsaxena.jpg
     homepage: https://saxenarohit.github.io/
+  - name: Alessandra Terranova
+    details: 'Supervisors: Lexi Birch, Björn Ross'
+    homepage: https://responsiblenlp.org/students/alessandra-terranova/
+  - name: Joshua Tint
+    details: 'Supervisors: Adam Lopez, Björn Ross'
+    homepage: https://jtint24.github.io/
+  - name: Nataliya Stepanova
+    details: 'Supervisors: Emily Allaway, Björn Ross, Ivan Titov'
+    homepage: https://smash.inf.ed.ac.uk/author/nataliya-stepanova/
+  - name: Jonas Waldendorf
+    details: 'Supervisors: Lexi Birch, Barry Haddow'
+    homepage: https://uk.linkedin.com/in/jonas-waldendorf-82158015b
   - name: Mengyu Wang
     details: 'Supervisors: Tiejun Ma, Shay Cohen'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.15.03 PM-2-446x446.png
@@ -251,10 +299,16 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Yiwang_profile-975x975.jpg
     image: ywang.jpg
     homepage: https://yiwang454.github.io/
+  - name: Damon Yu
+    details: 'Supervisors: Emily Allaway, Rosa Filgueira'
+    homepage: https://lilinyu97.com/
   - name: Simon Yu
     details: 'Supervisor: Jeff Pan'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Simon.jpg
     image: syu.jpg
+  - name: Giulio Zhou
+    details: 'Supervisors: Lexi Birch, Catherine Lai, Barry Haddow'
+    homepage: https://lacuna.tiptreesystems.com/author/giulio-zhou-6hmp
   - name: Hao Zhou
     details: 'Supervisors: Tiejun Ma, Luis Costa Sperb'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.15.03 PM-1-446x446.png
@@ -264,6 +318,9 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/citations-2.jpeg
     image: yzhao.jpeg
     homepage: https://yuzhaouoe.github.io/
+  - name: Yufan Zhao
+    details: 'Supervisor: Wenda Li'
+    homepage: https://wenda302.github.io/people/
 - title: Alumni
   people:
   - name: Omri Abend
