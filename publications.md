@@ -15,6 +15,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Burin Naowarat, Hao Tang, Sharon Goldwater. *Proceedings of the 30th Conference on Computational Natural Language Learning*, 2026.
 - [A Hybrid Inductive-Deductive Approach for Resource-Efficient Suicide Risk Detection in Counseling Conversations.](<https://doi.org/10.1007/978-3-032-16708-8_28>)  
   Ron Franco, Avi Segal, Kobi Gal. *HC@AIxIA+HYDRA*, 2026.
+- [AI Behavioral Evaluation Should Be Grounded in Psychophysics Across Marr’s Levels](<https://neurips.cc/virtual/2026/poster/140019>)  
+  Jonas Mueller, Bernhard Egger, Bjoern Eskofier, Pasquale Minervini, Antonio Rizzo, Marco Valentino, Dario Zanca. *Neural Information Processing Systems (Position Papers Track)*, 2026.
 - [AIMing for Standardised Explainability Evaluation in GNNs: A Framework and Case Study on Graph Kernel Networks.](<https://openreview.net/forum?id=onZkYXI7oe>)  
   Magdalena Proszewska, N. Siddharth. *Trans. Mach. Learn. Res.*, 2026.
 - [Analyzing LLM Instruction Optimization for Tabular Fact Verification](<https://aclanthology.org/2026.findings-eacl.161/>)  
@@ -67,6 +69,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Maike Züfle, Ondrej Klejch, Nicholas Sanders, Jan Niehues, Alexandra Birch, Tsz Kin Lam. *Findings of the Association for Computational Linguistics: ACL 2026*, 2026.
 - [Farsi Natural Language Processing: A Survey.](<https://doi.org/10.1016/J.IPM.2026.104912>)  
   Zahra Bokaei, Walid Magdy, Bonnie Webber. *Inf. Process. Manag.*, 2026.
+- [Fast and Expressive Multi-Token Prediction with Probabilistic Circuits](<https://arxiv.org/abs/2511.11346>)  
+  Andreas Grivas, Lorenzo Loconte, Emile van Krieken, Piotr Nawrot, Yu Zhao, Euan Wielewski, Pasquale Minervini, Edoardo Maria Ponti, Antonio Vergari. *International Conference on Machine Learning*, 2026.
 - [Faster Verified Real Root Isolation with Descartes' Rule of Signs (Short Paper).](<https://doi.org/10.4230/LIPICS.ITP.2026.32>)  
   Aeacus Sheng, Wenda Li, Paul B. Jackson. *ITP*, 2026.
 - [Finding Culture-Sensitive Neurons in Vision-Language Models](<https://aclanthology.org/2026.eacl-long.155/>)  
@@ -99,6 +103,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Amit Parekh, Sabrina McCallum, Kareem AlHasan, Malvina Nikandrou, Alessandro Suglia, Ioannis Konstas. *Trans. Mach. Learn. Res.*, 2026.
 - [GraphLit: Learning Text-Enriched Dynamic Character Network Representations for Literary Study](<https://aclanthology.org/2026.emnlp-main.301/>)  
   Gaspard Michel, Elena V. Epure, Romain Hennequin, Christophe Cerisara, Mirella Lapata. *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*, 2026.
+- [Graph-to-Table Interfaces Control Relational Generalisation](<https://arxiv.org/abs/2610.25993>)  
+  Alessandro Cagiano, Lorenzo Molfetta, Gianluca Moro, Matteo Zignani, Pasquale Minervini. *Learning on Graphs Conference*, 2026.
 - [GS-BrainText: A Multi-Site Brain Imaging Report Dataset from Generation Scotland for Clinical Natural Language Processing Development and Validation](<https://aclanthology.org/2026.clinicalnlp-1.11/>)  
   Beatrice Alex, Claire Grover, Arlene Casey, Richard Tobin, Heather Whalley, William Whiteley. *Proceedings of the 8th Workshop on Clinical Natural Language Processing (Clinical NLP) @ LREC 2026*, 2026.
 - [HBO: Hierarchical Balancing Optimization for Fine-Tuning Large Language Models.](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/df2d51e1d3e899241c5c4c779c1d509f-Abstract-Conference.html>)  
@@ -119,6 +125,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Rahaf Alharbi, Abdulelah Alturki, Watheq Mansour, Rana Malhas, Hamdy Mubarak, Kareem Mohamed Darwish, Tamer Elsayed, Walid Magdy. *Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks*, 2026.
 - [Learning and Reasoning on Knowledge and Heterogeneous Graphs in the era of Graph Foundation and Large Language Models.](<https://doi.org/10.14428/ESANN/2026.ES2026-4>)  
   Matteo Zignani, Pasquale Minervini, Roberto Interdonato, Manuel Dileo. *ESANN*, 2026.
+- [Learning GUI Grounding with Spatial Reasoning from Visual Feedback](<https://arxiv.org/abs/2509.21552>)  
+  Yu Zhao, Wei-Ning Chen, Huseyin A. Inan, Samuel Kessler, Lu Wang, Lukas Wutschitz, Fangkai Yang, Chaoyun Zhang, Pasquale Minervini, Saravan Rajmohan, Robert Sim. *International Conference on Machine Learning*, 2026.
 - [Learning to Summarize by Learning to Quiz: Adversarial Agentic Collaboration for Long Document Summarization.](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/ca43ec7dfe665578015dff613b01a837-Abstract-Conference.html>)  
   Weixuan Wang, Minghao Wu, Barry Haddow, Alexandra Birch. *ICLR*, 2026.
 - [Le$bean or lesbian? A survey of marginalised users' motivations for obfuscation on TikTok.](<https://doi.org/10.1080/0144929X.2025.2553152>)  
@@ -127,6 +135,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Zhiwei Hu, Víctor Gutiérrez-Basulto, Zhiliang Xiang, Ru Li, Jeff Z. Pan. *Neurocomputing*, 2026.
 - [Lightweight Latent Reasoning for Narrative Tasks](<https://aclanthology.org/2026.tacl-1.98/>)  
   Alexander Gurung, Esmeralda S. Whitammer, Mirella Lapata. *Transactions of the Association for Computational Linguistics, Volume 14*, 2026.
+- [Logit-Contribution Scoring Identifies Non-Literal Retrieval Heads](<https://arxiv.org/abs/2607.01002>)  
+  Aryo Pradipta Gema, Beatrice Alex, Pasquale Minervini. *Neural Information Processing Systems*, 2026.
 - [Long-Context Reasoning Through Proxy-Based Chain-of-Thought Tuning](<https://aclanthology.org/2026.acl-long.1917/>)  
   Miao Li, Irina Saparina, Alexander Gurung, Mirella Lapata. *Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*, 2026.
 - [Low-Rank Compression of Language Models via Differentiable Rank Selection](<https://aclanthology.org/2026.lrec-1.787/>)  
@@ -183,6 +193,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Farooq Ahmad Wani, Alessandro Suglia, Rohit Saxena, Aryo Pradipta Gema, Wai-Chung Kwan, Fazl Barez, Maria Sofia Bucarelli, Fabrizio Silvestri, Pasquale Minervini. *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*, 2026.
 - [SciTrek: Evaluating and Improving Long-Context Numerical Reasoning over Scientific Articles.](<https://openreview.net/forum?id=QCwLJISzzG>)  
   Miao Li, Alexander Gurung, Irina Saparina, Mirella Lapata. *Trans. Mach. Learn. Res.*, 2026.
+- [SCOPE: Self-Play via Co-Evolving Policies for Open-Ended Tasks](<https://arxiv.org/abs/2605.31433>)  
+  Wai-Chung Kwan, Aryo Pradipta Gema, Joshua Ong Jun Leang, Pasquale Minervini. *Neural Information Processing Systems*, 2026.
 - [SECURE: Semantics-aware Embodied Conversation under Unawareness for Lifelong Robot Learning](<https://proceedings.mlr.press/v330/rubavicius26a.html>)  
   Rimvydas Rubavicius, Peter David Fagan, Alex Lascarides, Subramanian Ramamoorthy. *Proceedings of the 4th Conference on Lifelong Learning Agents*, 2026.
 - [Self-Sum: Teaching an Agent to Decide Itself When and What to Summarize](<https://aclanthology.org/2026.findings-acl.447/>)  
@@ -237,6 +249,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Osama E. Youssef, Ahmed Ali, Walid Magdy. *Proceedings of The Fourth Arabic Natural Language Processing Conference*, 2026.
 - [Validating Automatic Evaluation of Controllable Counterspeech Generation: Rankings Matter More Than Scores](<https://aclanthology.org/2026.eacl-long.193/>)  
   Yi Zheng, Björn Ross, Walid Magdy. *Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)*, 2026.
+- [VLM-RobustBench: A Comprehensive Benchmark for Robustness of Vision-Language Models](<https://arxiv.org/abs/2603.06148>)  
+  Rohit Saxena, Alessandro Suglia, Pasquale Minervini. *International Conference on Machine Learning*, 2026.
 - [VoyagerVision: Investigating the Role of Multi-modal Information for Open-ended Learning Systems](<https://doi.org/10.1007/978-3-032-07938-1_31>)  
   Ethan Smyth, Alessandro Suglia. *Advances in Intelligent Systems and Computing*, 2026.
 - [When Does Hate Transfer? A Large-Scale Study of Cross-Lingual Hate Speech Detection](<https://aclanthology.org/2026.emnlp-main.1491/>)  
@@ -260,6 +274,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Coleman Haley, Sharon Goldwater, Edoardo Ponti. *Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)*, 2025.
 - [A language-agnostic model of child language acquisition.](<https://doi.org/10.1016/J.CSL.2024.101714>)  
   Louis Mahon, Omri Abend, Uri Berger, Katherine Demuth, Mark Johnson, Mark Steedman. *Comput. Speech Lang.*, 2025.
+- [Aligning Generalisation Between Humans and Machines](<https://doi.org/10.1038/s42256-025-01109-4>)  
+  Filip Ilievski, Barbara Hammer, Frank van Harmelen, Benjamin Paaßen, Sascha Saralajew, Ute Schmid, Michael Biehl, Marianna Bolognesi, Xin Luna Dong, Kiril Gashteovski, Pascal Hitzler, Giuseppe Marra, Pasquale Minervini, Martin Mundt, Axel-Cyrille Ngonga Ngomo, Alessandro Oltramari, Gabriella Pasi, Zeynep G. Saribatur, Luciano Serafini, John Shawe-Taylor, Vered Shwartz, Gabriella Skitalinskaya, Clemens Stachl, Gido M. van de Ven, Thomas Villmann. *Nature Machine Intelligence*, 2025.
 - [An Auditing Test to Detect Behavioral Shift in Language Models.](<https://openreview.net/forum?id=h0jdAboh0o>)  
   Leo Richter, Xuanli He, Pasquale Minervini, Matt J. Kusner. *ICLR*, 2025.
 - [AQE-RF: An Adaptive Quantifier Extension and Rule-Filtering Graph Network for Logical Reasoning of Text.](<https://doi.org/10.1109/TNNLS.2025.3588525>)  
@@ -470,6 +486,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Liang Cheng, Tianyi Li, Zhaowei Wang, Tianyang Liu, Mark Steedman. *Findings of the Association for Computational Linguistics: ACL 2025*, 2025.
 - [Noise-powered Multi-modal Knowledge Graph Representation Framework](<https://aclanthology.org/2025.coling-main.11/>)  
   Zhuo Chen, Yin Fang, Yichi Zhang, Lingbing Guo, Jiaoyan Chen, Jeff Z. Pan, Huajun Chen, Wen Zhang. *Proceedings of the 31st International Conference on Computational Linguistics*, 2025.
+- [Noiser: Bounded Input Perturbations for Attributing Large Language Models](<https://arxiv.org/abs/2504.02911>)  
+  Mohammad Reza Ghasemi Madani, Aryo Pradipta Gema, Gabriele Sarti, Yu Zhao, Pasquale Minervini, Andrea Passerini. *Conference on Language Modeling*, 2025.
 - [No Train but Gain: Language Arithmetic for training-free Language Adapters enhancement](<https://aclanthology.org/2025.coling-main.737/>)  
   Mateusz Klimaszewski, Piotr Andruszkiewicz, Alexandra Birch. *Proceedings of the 31st International Conference on Computational Linguistics*, 2025.
 - [One More Question is Enough, Expert Question Decomposition (EQD) Model for Domain Quantitative Reasoning](<https://aclanthology.org/2025.findings-emnlp.1108/>)  
@@ -703,6 +721,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Chuang Liu, Renren Jin, Mark Steedman, Deyi Xiong. *Proceedings of the 1st Workshop on Data Contamination (CONDA)*, 2024.
 - [Evaluating LLMs for Targeted Concept Simplification for Domain-Specific Texts](<https://aclanthology.org/2024.emnlp-main.357/>)  
   Sumit Asthana, Hannah Rashkin, Elizabeth Clark, Fantine Huot, Mirella Lapata. *Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing*, 2024.
+- [Evaluating the Adversarial Robustness of Retrieval-Based In-Context Learning for Large Language Models](<https://arxiv.org/abs/2405.15984>)  
+  Simon Yu, Jie He, Pasquale Minervini, Jeff Z. Pan. *Conference on Language Modeling*, 2024.
 - [Exceptions, Instantiations, and Overgeneralization: Insights into How Language Models Process Generics](<https://aclanthology.org/2024.cl-4.2/>)  
   Emily Allaway, Chandra Bhagavatula, Jena D. Hwang, Kathleen McKeown, Sarah-Jane Leslie. *Computational Linguistics, Volume 50, Issue 4 - December 2024*, 2024.
 - [Explainability and Hate Speech: Structured Explanations Make Social Media Moderators Faster](<https://aclanthology.org/2024.acl-short.38/>)  
@@ -719,6 +739,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Pinelopi Papalampidi, Frank Keller, Mirella Lapata. *IEEE Trans. Pattern Anal. Mach. Intell.*, 2024.
 - [First Tragedy, then Parse: History Repeats Itself in the New Era of Large Language Models](<https://aclanthology.org/2024.naacl-long.128/>)  
   Naomi Saphra, Eve Fleisig, Kyunghyun Cho, Adam Lopez. *Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)*, 2024.
+- [Forklift: An Extensible Neural Lifter](<https://arxiv.org/abs/2404.16041>)  
+  Jordi Armengol-Estapé, Rodrigo C. O. Rocha, Jackson Woodruff, Pasquale Minervini, Michael F. P. O'Boyle. *Conference on Language Modeling*, 2024.
 - [Formalising Half of a Graduate Textbook on Number Theory (Short Paper).](<https://doi.org/10.4230/LIPICS.ITP.2024.40>)  
   Manuel Eberl, Anthony Bordg, Lawrence C. Paulson, Wenda Li. *ITP*, 2024.
 - [Fostering effective hybrid human-LLM reasoning and decision making.](<https://doi.org/10.3389/FRAI.2024.1464690>)  
@@ -751,6 +773,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Wen Zhang, Jiaoyan Chen, Juan Li, Zezhong Xu, Jeff Z. Pan, Huajun Chen. *ICKG*, 2024.
 - [Large Language Models Relearn Removed Concepts](<https://aclanthology.org/2024.findings-acl.492/>)  
   Michelle Lo, Fazl Barez, Shay B. Cohen. *Findings of the Association for Computational Linguistics: ACL 2024*, 2024.
+- [Large language models surpass human experts in predicting neuroscience results](<https://doi.org/10.1038/s41562-024-02046-9>)  
+  Xiaoliang Luo, Akilles Rechardt, Guangzhi Sun, Kevin K. Nejad, Felipe Yáñez, Bati Yilmaz, Kangjoo Lee, Alexandra O. Cohen, Valentina Borghesani, Anton Pashkov, Daniele Marinazzo, Jonathan Nicholas, Alessandro Salatiello, Ilia Sucholutsky, Pasquale Minervini, Sepehr Razavi, Roberta Rocca, Elkhan Yusifov, Tereza Okalova, Nianlong Gu, Martin Ferianc, Mikail Khona, Kaustubh R. Patil, Pui-Shee Lee, Rui Mata, Nicholas E. Myers, Jennifer K. Bizley, Sebastian Musslick, Isil Poyraz Bilgin, Guiomar Niso, Justin M. Ales, Michael Gaebler, N. Apurva Ratan Murty, Leyla Loued-Khenissi, Anna Behler, Chloe M. Hall, Jessica Dafflon, Sherry Dongqi Bao, Bradley C. Love. *Nature Human Behaviour*, 2024.
 - [Layer by Layer: Uncovering Where Multi-Task Learning Happens in Instruction-Tuned Large Language Models](<https://aclanthology.org/2024.emnlp-main.847/>)  
   Zheng Zhao, Yftah Ziser, Shay B. Cohen. *Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing*, 2024.
 - [LeanReasoner: Boosting Complex Logical Reasoning with Lean](<https://aclanthology.org/2024.naacl-long.416/>)  
