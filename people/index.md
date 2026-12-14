@@ -200,9 +200,10 @@ groups:
     image: rdobreva.jpg
     homepage: https://radidd.github.io/
   - name: Xiaotang (Christina) Du
-    details: 'Supervisors: Pasquale Minervini, Ivan Titov'
+    details: 'Supervisors: Emily Allaway, Pasquale Minervini, Ivan Titov'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/xiaotang_profile-975x975.jpg
     image: xdu.jpg
+    homepage: https://xiaodu0123.github.io/
   - name: Alex Gurung
     details: 'Supervisor: Mirella Lapata'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/profile_pic-scaled-975x975.jpg
@@ -245,6 +246,9 @@ groups:
     details: 'Supervisors: Paul Jackson, Wenda Li'
     image: akhovanov.jpg
     homepage: https://wenda302.github.io/people/
+  - name: Chaeeun Lee
+    details: 'Supervisors: Ian Simpson, Pasquale Minervini'
+    homepage: https://chaeeunlee-io.github.io/
   - name: Oli Danyi Liu
     details: 'Supervisor: Sharon Goldwater'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2021/10/DSC04405-2_Liu-Oli-975x975.jpg
@@ -301,6 +305,9 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/citations.jpeg
     image: yqiu.jpeg
     homepage: https://yfqiu.netlify.app/
+  - name: Neel Rajani
+    details: 'Supervisors: Ivan Titov, Pasquale Minervini'
+    homepage: https://neelectric.github.io/
   - name: Alice Ross
     details: 'Supervisor: Catherine Lai'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/AR.jpg
@@ -371,7 +378,7 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.15.03 PM-1-446x446.png
     image: hzhou.png
   - name: Yu Zhao
-    details: 'Supervisors: Pasquale Minervini, Mirella Lapata'
+    details: 'Supervisors: Pasquale Minervini, Mirella Lapata, Fazl Barez'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/citations-2.jpeg
     image: yzhao.jpeg
     homepage: https://yuzhaouoe.github.io/
