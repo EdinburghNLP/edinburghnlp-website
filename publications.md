@@ -57,6 +57,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Imane Guellil, Yousra Berrachedi, Nidhal Eddine Chenni, Massi-Nissa Abboud, Jinge Wu, Honghan Wu, Beatrice Alex. *SN Comput. Sci.*, 2026.
 - [Detecting Potentially Under-annotated Explicit Discourse Connectives in the Penn Discourse Treebank (PDTB-3) with LLMs](<https://aclanthology.org/2026.lrec-1.158/>)  
   Yueh-Ting Chuang, Xixian Liao, Bonnie Webber. *Proceedings of the Fifteenth Language Resources and Evaluation Conference*, 2026.
+- [Do Composed Image Retrieval Benchmarks Require Multimodal Composition?](<https://neurips.cc/virtual/2026/loc/paris/poster/139137>)  
+  Matteo Attimonelli, Alessandro De Bellis, Aryo Pradipta Gema, Rohit Saxena, Monica Sekoyan, Wai-Chung Kwan, Claudio Pomo, Alessandro Suglia, Dietmar Jannach, Tommaso Di Noia, Pasquale Minervini. *NeurIPS*, 2026.
 - [Does Out-of-Sight Equal Out-of-Mind in CoT Monitorability?](<https://aclanthology.org/2026.blackboxnlp-1.30/>)  
   Pedro Ferreira, Wilker Aziz, Ivan Titov. *Proceedings of the 9th BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP*, 2026.
 - [Evaluating Image Forgery Detection and Propaganda in Manipulated Images of the Russian Trolls Campaign.](<https://doi.org/10.1109/MIC.2026.3702065>)  
@@ -93,6 +95,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Umut Halil, Le Zhang, Jin Huang, Yuwei Zhang, Xinyu Hou, Andre Melo, Shriram Piramanayagam, Amela Fejza, Ruofei Lai, Yang Ren, Pavlos Vougiouklis, Jeff Z. Pan. *Findings of the Association for Computational Linguistics: EMNLP 2026*, 2026.
 - ["God says we are right!': The Interplay between Religion and Propaganda on Arabic Social Media.](<https://doi.org/10.1145/3772318.3791732>)  
   Mahmoud Fawzi, Björn Ross, Walid Magdy. *CHI*, 2026.
+- [GPTNT: Benchmarking Real-Time Collaboration Between Multimodal Agents on Keep Talking And Nobody Explodes](<https://openreview.net/forum?id=BXJlDltbtq>)  
+  Amit Parekh, Sabrina McCallum, Kareem AlHasan, Malvina Nikandrou, Alessandro Suglia, Ioannis Konstas. *Trans. Mach. Learn. Res.*, 2026.
 - [GraphLit: Learning Text-Enriched Dynamic Character Network Representations for Literary Study](<https://aclanthology.org/2026.emnlp-main.301/>)  
   Gaspard Michel, Elena V. Epure, Romain Hennequin, Christophe Cerisara, Mirella Lapata. *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*, 2026.
 - [GS-BrainText: A Multi-Site Brain Imaging Report Dataset from Generation Scotland for Clinical Natural Language Processing Development and Validation](<https://aclanthology.org/2026.clinicalnlp-1.11/>)  
@@ -233,6 +237,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Osama E. Youssef, Ahmed Ali, Walid Magdy. *Proceedings of The Fourth Arabic Natural Language Processing Conference*, 2026.
 - [Validating Automatic Evaluation of Controllable Counterspeech Generation: Rankings Matter More Than Scores](<https://aclanthology.org/2026.eacl-long.193/>)  
   Yi Zheng, Björn Ross, Walid Magdy. *Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)*, 2026.
+- [VoyagerVision: Investigating the Role of Multi-modal Information for Open-ended Learning Systems](<https://doi.org/10.1007/978-3-032-07938-1_31>)  
+  Ethan Smyth, Alessandro Suglia. *Advances in Intelligent Systems and Computing*, 2026.
 - [When Does Hate Transfer? A Large-Scale Study of Cross-Lingual Hate Speech Detection](<https://aclanthology.org/2026.emnlp-main.1491/>)  
   Zahra Bokaei, Walid Magdy, Bonnie Webber. *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*, 2026.
 - [When transformers learn “impossible” languages, what do they learn?](<https://aclanthology.org/2026.conll-main.24/>)  
@@ -294,6 +300,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Manita Pote, Tugrulcan Elmas, Alessandro Flammini, Filippo Menczer. *ICWSM*, 2025.
 - [Correction: Cross-linguistically consistent semantic and syntactic annotation of child-directed speech.](<https://doi.org/10.1007/S10579-024-09775-3>)  
   Ida Szubert, Omri Abend, Nathan Schneider, Samuel Gibbon, Louis Mahon, Sharon Goldwater, Mark Steedman. *Lang. Resour. Evaluation*, 2025.
+- [CROPE: Evaluating In-Context Adaptation of Vision and Language Models to Culture-Specific Concepts](<https://aclanthology.org/2025.naacl-long.402/>)  
+  Malvina Nikandrou, Georgios Pantazopoulos, Nikolas Vitsakis, Ioannis Konstas, Alessandro Suglia. *Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)*, 2025.
 - [Cross-Lingual and Cross-Cultural Variation in Image Descriptions](<https://aclanthology.org/2025.naacl-long.478/>)  
   Uri Berger, Edoardo Ponti. *Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)*, 2025.
 - [Cross-linguistically consistent semantic and syntactic annotation of child-directed speech.](<https://doi.org/10.1007/S10579-024-09734-Y>)  
@@ -476,6 +484,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Andreas Grivas, Claire Grover, Richard Tobin, Clare Llewellyn, Eleojo Oluwaseun Abubakar, Chunyu Zheng, Chris Dibben, Alan Marshall, David J. Pearce, Beatrice Alex. *Inf. Process. Manag.*, 2025.
 - [PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants](<https://aclanthology.org/2025.findings-acl.927/>)  
   Zheng Zhao, Clara Vania, Subhradeep Kayal, Naila Khan, Shay B. Cohen, Emine Yilmaz. *Findings of the Association for Computational Linguistics: ACL 2025*, 2025.
+- [Playpen: An Environment for Exploring Learning From Dialogue Game Feedback](<https://aclanthology.org/2025.emnlp-main.1517/>)  
+  Nicola Horst, Davide Mazzaccara, Antonia Schmidt, Michael Sullivan, Filippo Momentè, Luca Franceschetti, Philipp Sadler, Sherzod Hakimov, Alberto Testoni, Raffaella Bernardi, Raquel Fernández, Alexander Koller, Oliver Lemon, David Schlangen, Mario Giulianelli, Alessandro Suglia. *Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing*, 2025.
 - [PoisonBench: Assessing Language Model Vulnerability to Poisoned Preference Data.](<https://proceedings.mlr.press/v267/fu25e.html>)  
   Tingchen Fu, Mrinank Sharma, Philip Torr, Shay B. Cohen, David Krueger, Fazl Barez. *ICML*, 2025.
 - [Position: Formal Mathematical Reasoning - A New Frontier in AI.](<https://proceedings.mlr.press/v267/yang25az.html>)  
@@ -546,6 +556,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Eddie L. Ungless, Björn Ross, Zachary Horne. *CHI Extended Abstracts*, 2025.
 - [Transferrable Surrogates in Expressive Neural Architecture Search Spaces.](<https://proceedings.mlr.press/v293/qin25a.html>)  
   Shiwen Qin, Gabriela Kadlecová, Martin Pilát, Shay B. Cohen, Roman Neruda, Elliot J. Crowley, Jovita Lukasik, Linus Ericsson. *AutoML*, 2025.
+- [Triangulating LLM Progress through Benchmarks, Games, and Cognitive Tests](<https://aclanthology.org/2025.findings-emnlp.1092/>)  
+  Filippo Momentè, Alessandro Suglia, Mario Giulianelli, Ambra Ferrari, Alexander Koller, Oliver Lemon, David Schlangen, Raquel Fernández, Raffaella Bernardi. *Findings of the Association for Computational Linguistics: EMNLP 2025*, 2025.
 - [TSPRank: Bridging Pairwise and Listwise Methods with a Bilinear Travelling Salesman Model.](<https://doi.org/10.1145/3690624.3709234>)  
   Weixian Waylon Li, Yftah Ziser, Yifei Xie, Shay B. Cohen, Tiejun Ma. *KDD (1)*, 2025.
 - [TS-SQL: Test-driven Self-refinement for Text-to-SQL](<https://aclanthology.org/2025.findings-emnlp.156/>)  
