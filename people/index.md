@@ -145,6 +145,7 @@ groups:
   people:
   - name: Tom Bidewell
     details: 'Supervisors: Björn Ross, Clare Llewellyn'
+    image: tbidewell.jpg
     homepage: https://responsiblenlp.org/students/tom-bidewell/
   - name: Zahra Bokaee
     details: 'Supervisors: Walid Magdy, Bonnie Webber'
@@ -162,6 +163,7 @@ groups:
     homepage: https://smash.inf.ed.ac.uk/author/sandrine-chausson/
   - name: Alison Chi
     details: 'Supervisors: Emily Allaway, Hannah Rohde'
+    image: achi.jpg
     homepage: https://alisonhc.github.io/
   - name: Artemis Deligianni
     details: 'Supervisors: Zachary Horne, Martin Pickering'
@@ -169,12 +171,15 @@ groups:
     image: adeligianni.png
   - name: Chenxin Diao
     details: 'Supervisor: Emily Allaway'
+    image: cdiao.jpg
     homepage: https://cxdiao.com/
   - name: Gustavo Cilleruelo Calderón
     details: 'Supervisors: Emily Allaway, Lexi Birch'
+    image: gcilleruelocalderon.jpg
     homepage: https://gustavocilleruelo.com/
   - name: Cyndie Demeocq
     details: 'Supervisors: Björn Ross, Alex Taylor'
+    image: cdemeocq.jpg
     homepage: https://responsiblenlp.org/students/cyndie-demeocq/
   - name: Radina Dobreva
     details: 'Supervisor: Lexi Birch'
@@ -225,6 +230,7 @@ groups:
     homepage: https://remorax.github.io/
   - name: Artie Khovanov
     details: 'Supervisors: Paul Jackson, Wenda Li'
+    image: akhovanov.jpg
     homepage: https://wenda302.github.io/people/
   - name: Oli Danyi Liu
     details: 'Supervisor: Sharon Goldwater'
@@ -249,6 +255,7 @@ groups:
     homepage: https://pnawrot.com/
   - name: Max Norris
     details: 'Supervisors: Sahan Bulathwela, Kobi Gal'
+    image: mnorris.jpg
     homepage: https://maxonorris.com/
   - name: Paul Owoicho
     details: 'Supervisor: Jeff Dalton'
@@ -257,6 +264,7 @@ groups:
     homepage: https://www.linkedin.com/in/paulowoicho/
   - name: Mugdha Pandya
     details: 'Supervisors: Björn Ross, Zeerak Talat'
+    image: mpandya.jpg
     homepage: https://responsiblenlp.org/students/mugdha-pandya/
   - name: Argyrios Papoudakis
     details: 'Supervisor: Frank Keller'
@@ -265,6 +273,7 @@ groups:
     homepage: https://apapoudakis.github.io/
   - name: Xingzhi Qi
     details: 'Supervisors: Wenda Li, David Aspinall'
+    image: xqi.jpg
     homepage: https://www.dennyqi.com/
   - name: Shiwen Qin
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/idphoto-975x975.png
@@ -293,6 +302,7 @@ groups:
     homepage: https://mohdsanadzakirizvi.github.io/
   - name: Jacquie Rowe
     details: 'Supervisors: Lexi Birch, Shannon Vallor'
+    image: jrowe.jpg
     homepage: https://responsiblenlp.org/students/jacqueline-rowe/
   - name: Ariadna Sanchez
     details: 'Supervisors: Simon King, Korin Richmond'
@@ -301,15 +311,19 @@ groups:
     homepage: https://ariadnasc.github.io/
   - name: Nataliya Stepanova
     details: 'Supervisors: Emily Allaway, Björn Ross, Ivan Titov'
+    image: nstepanova.jpg
     homepage: https://smash.inf.ed.ac.uk/author/nataliya-stepanova/
   - name: Alessandra Terranova
     details: 'Supervisors: Lexi Birch, Björn Ross'
+    image: aterranova.jpg
     homepage: https://responsiblenlp.org/students/alessandra-terranova/
   - name: Joshua Tint
     details: 'Supervisors: Adam Lopez, Björn Ross'
+    image: jtint.jpg
     homepage: https://jtint24.github.io/
   - name: Jonas Waldendorf
     details: 'Supervisors: Lexi Birch, Barry Haddow'
+    image: jwaldendorf.jpg
     homepage: https://uk.linkedin.com/in/jonas-waldendorf-82158015b
   - name: Mengyu Wang
     details: 'Supervisors: Tiejun Ma, Shay Cohen'
@@ -322,6 +336,7 @@ groups:
     homepage: https://yiwang454.github.io/
   - name: Damon Yu
     details: 'Supervisors: Emily Allaway, Rosa Filgueira'
+    image: dyu.jpg
     homepage: https://lilinyu97.com/
   - name: Simon Yu
     details: 'Supervisor: Jeff Pan'
@@ -329,6 +344,7 @@ groups:
     image: syu.jpg
   - name: Giulio Zhou
     details: 'Supervisors: Lexi Birch, Catherine Lai, Barry Haddow'
+    image: gzhou.jpg
     homepage: https://lacuna.tiptreesystems.com/author/giulio-zhou-6hmp
   - name: Hao Zhou
     details: 'Supervisors: Tiejun Ma, Luis Costa Sperb'
