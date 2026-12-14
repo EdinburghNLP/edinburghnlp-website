@@ -69,7 +69,7 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Maike Züfle, Ondrej Klejch, Nicholas Sanders, Jan Niehues, Alexandra Birch, Tsz Kin Lam. *Findings of the Association for Computational Linguistics: ACL 2026*, 2026.
 - [Farsi Natural Language Processing: A Survey.](<https://doi.org/10.1016/J.IPM.2026.104912>)  
   Zahra Bokaei, Walid Magdy, Bonnie Webber. *Inf. Process. Manag.*, 2026.
-- [Fast and Expressive Multi-Token Prediction with Probabilistic Circuits](<https://arxiv.org/abs/2511.11346>)  
+- [Fast and Expressive Multi-Byte Prediction with Probabilistic Circuits](<https://arxiv.org/abs/2511.11346>)  
   Andreas Grivas, Lorenzo Loconte, Emile van Krieken, Piotr Nawrot, Yu Zhao, Euan Wielewski, Pasquale Minervini, Edoardo Maria Ponti, Antonio Vergari. *International Conference on Machine Learning*, 2026.
 - [Faster Verified Real Root Isolation with Descartes' Rule of Signs (Short Paper).](<https://doi.org/10.4230/LIPICS.ITP.2026.32>)  
   Aeacus Sheng, Wenda Li, Paul B. Jackson. *ITP*, 2026.
