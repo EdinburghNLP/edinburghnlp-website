@@ -90,6 +90,11 @@ groups:
     image: msteedman.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/mark_steedman.jpg
     homepage: https://homepages.inf.ed.ac.uk/steedman/
+  - name: Alessandro Suglia
+    details: Embodied and multimodal NLP, including agents that learn language by interacting with the world and with people, conversational AI and generative AI for robotics.
+    image: asuglia.jpg
+    image_source: https://alesuglia.github.io/author/dr-alessandro-suglia/avatar_hu5143900329186874839.jpg
+    homepage: https://alesuglia.github.io/
   - name: Ivan Titov
     details: Statistical and multilingual approaches to language understanding, syntactic and semantic parsing, and probabilistic models of graphs.
     image: ititov.jpg
