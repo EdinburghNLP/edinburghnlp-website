@@ -313,6 +313,11 @@ groups:
   - name: Nataliya Stepanova
     details: 'Supervisors: Emily Allaway, Björn Ross, Ivan Titov'
     homepage: https://smash.inf.ed.ac.uk/author/nataliya-stepanova/
+  - name: Yintao Tai
+    details: 'Supervisors: Frank Keller, Antonio Vergari'
+    image_source: https://taiyintao.me/images/avatar.jpeg
+    image: ytai.jpg
+    homepage: https://taiyintao.me/
   - name: Alessandra Terranova
     details: 'Supervisors: Lexi Birch, Björn Ross'
     homepage: https://responsiblenlp.org/students/alessandra-terranova/
