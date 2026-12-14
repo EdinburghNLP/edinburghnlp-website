@@ -90,6 +90,10 @@ groups:
     image: msteedman.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/mark_steedman.jpg
     homepage: https://homepages.inf.ed.ac.uk/steedman/
+  - name: Zeerak Talat
+    details: Content moderation, fairness in machine learning, online abuse, privacy-preserving machine learning, and critical data and algorithm studies
+    image_source: https://zeerak.org/assets/img/home_updated.jpg
+    homepage: https://zeerak.org
   - name: Ivan Titov
     details: Statistical and multilingual approaches to language understanding, syntactic and semantic parsing, and probabilistic models of graphs.
     image: ititov.jpg
@@ -213,6 +217,11 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.11.45 PM.png
     image: ngregorio.png
     homepage: https://naiina.github.io/
+  - name: Bengü Gülay
+    details: 'Supervisors: Zeerak Talat, Marc Juarez'
+    image_source: https://bengulay.github.io/public/ben.jpg
+    image: bgulay.jpg
+    homepage: https://bengulay.github.io
   - name: Giwon Hong
     details: 'Supervisors: Pasquale Minervini, Edoardo Ponti'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/1670819907580-631x631.jpg
@@ -236,6 +245,11 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/VivekIyer-975x975.jpg
     image: viyer.jpg
     homepage: https://remorax.github.io/
+  - name: Jenny Jones
+    details: 'Supervisors: April Bailey, Holly Branigan, Zeerak Talat'
+    image_source: https://responsiblenlp.org/wp-content/uploads/jenny_jones.jpg
+    image: jjones.jpg
+    homepage: https://responsiblenlp.org/students/jenny-jones/
   - name: Artie Khovanov
     details: 'Supervisors: Paul Jackson, Wenda Li'
     image: akhovanov.jpg
@@ -315,6 +329,11 @@ groups:
     details: 'Supervisors: Lexi Birch, Shannon Vallor'
     image: jrowe.jpg
     homepage: https://responsiblenlp.org/students/jacqueline-rowe/
+  - name: Vasilisa Rudykh
+    details: 'Supervisors: Zeerak Talat, Adam Lopez'
+    image_source: https://images.squarespace-cdn.com/content/v1/61519ebe46a933184f1a18a3/8d9c74bb-bde8-49d3-adb0-82c6b664f068/vasilisa.JPG?format=1000w
+    image: vrudykh.jpg
+    homepage: https://www.technomoralfutures.uk/our-people-and-staff/vasilisa-rudykh
   - name: Ariadna Sanchez
     details: 'Supervisors: Simon King, Korin Richmond'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/IMG_1840-975x975.jpeg
