@@ -26,7 +26,7 @@ groups:
     image: jdalton.jpeg
     homepage: https://grilllab.ai/
   - name: Tuğrulcan Elmas (Tj)
-    details: Computational social science and social media, including coordinated campaigns, misinformation and polarization.
+    details: Computational social science, social media, misinformation, and AI for education and science.
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/citations-1.jpeg
     image: ttj.jpeg
     homepage: https://tugrulcan.com/
