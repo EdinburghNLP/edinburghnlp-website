@@ -177,10 +177,18 @@ groups:
     details: 'Supervisors: Emily Allaway, Lexi Birch'
     image: gcilleruelocalderon.jpg
     homepage: https://gustavocilleruelo.com/
+  - name: Ed Cottle
+    details: 'Supervisors: Shay Cohen, Ivan Titov'
+    image_source: https://bollin.inf.ed.ac.uk/img/people/ecottle.jpg
+    image: ecottle.jpg
   - name: Cyndie Demeocq
     details: 'Supervisors: Björn Ross, Alex Taylor'
     image: cdemeocq.jpg
     homepage: https://responsiblenlp.org/students/cyndie-demeocq/
+  - name: Dimitris Dimakopoulos
+    details: 'Supervisors: Shay Cohen, Yannis Konstas'
+    image_source: https://bollin.inf.ed.ac.uk/img/people/ddimakopoulos.jpg
+    image: ddimakopoulos.jpg
   - name: Radina Dobreva
     details: 'Supervisor: Lexi Birch'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/woman.jpg
@@ -257,6 +265,9 @@ groups:
     details: 'Supervisors: Sahan Bulathwela, Kobi Gal'
     image: mnorris.jpg
     homepage: https://maxonorris.com/
+  - name: Dayyán O'Brien
+    details: 'Supervisors: Emily Allaway and Shay Cohen'
+    homepage: https://dayyan.io/
   - name: Paul Owoicho
     details: 'Supervisor: Jeff Dalton'
     image_source: https://grilllab.ai/assets/img/Paul_Owoicho.jpg
@@ -342,6 +353,10 @@ groups:
     details: 'Supervisor: Jeff Pan'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Simon.jpg
     image: syu.jpg
+  - name: Zhaofeng Zhang
+    details: 'Supervisors: Tiejun Ma and Shay Cohen'
+    image_source: https://bollin.inf.ed.ac.uk/img/people/zzhang.jpg
+    image: zzhang.jpg
   - name: Giulio Zhou
     details: 'Supervisors: Lexi Birch, Catherine Lai, Barry Haddow'
     image: gzhou.jpg
