@@ -113,6 +113,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Riyadh Alnasser, Yusuf Mücahit Çetinkaya, Sumin Zhao, Tugrulcan Elmas. *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*, 2026.
 - [How broad is that claim? Mapping Generalisation in NLP Research](<https://aclanthology.org/2026.emnlp-main.2459/>)  
   Chenxin Diao, Nataliya Stepanova, Emily Allaway. *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*, 2026.
+- [How Well Do Vision-Language Models Understand Movies?](<https://aclanthology.org/2026.emnlp-main.1702/>)  
+  Emmanouil Zaranis, António Farinhas, Saul Santos, Beatriz Canaverde, Miguel Moura Ramos, Wafaa Mohammed, Giuseppe Attanasio, Chrysoula Zerva, Nithin Sivakumaran, Shoubin Yu, Elena Bueno-Benito, Aditya K Surikuchi, Ben Peters, Danae Sanchez Villegas, Andre G. Viveiros, Pavlo Vasylenko, Baohao Liao, Sonal Sannigrahi, Jaehong Yoon, Elias Stengel-Eskin, Mariella Dimiccoli, Oswald Lanz, Alessandro Suglia, Mohit Bansal, Sandro Pezzelle, Stella Frank, Vlad Niculae, Desmond Elliott, Raffaella Bernardi, Raquel Fernández, Andre Martins. *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*, 2026.
 - [Illusions of Confidence? Diagnosing LLM Truthfulness via Neighborhood Consistency](<https://aclanthology.org/2026.acl-long.203/>)  
   Haoming Xu, Ningyuan Zhao, Yunzhi Yao, Weihong Xu, Hongru Wang, Xinle Deng, Shumin Deng, Jeff Z. Pan, Huajun Chen, Ningyu Zhang. *Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*, 2026.
 - [Integrating Counterfactual Simulations with Language Models for Explaining Multi-Agent Behaviour.](<https://dl.acm.org/doi/10.65109/MCSD1905>)  
@@ -183,6 +185,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Lucy Havens, Melissa Terras, Benjamin Bach, Beatrice Alex. *FAccT*, 2026.
 - [ReLUPruner: Rethinking ReLU Importance with Taylor Expansion for Efficient Private Inference.](<https://doi.org/10.1609/AAAI.V40I28.39502>)  
   Zhenpeng Li, Jinshuo Liu, Xinyan Wang, Lina Wang, Jeff Z. Pan. *AAAI*, 2026.
+- [Retrievit: In-context Retrieval Capabilities of Transformers, State Space Models, and Hybrid Architectures](<https://openreview.net/forum?id=PxkhbVeRRj>)  
+  Georgios Pantazopoulos, Malvina Nikandrou, Ioannis Konstas, Alessandro Suglia. *Trans. Mach. Learn. Res.*, 2026.
 - [Retrofitting language models to operate over bytes](<https://doi.org/10.1038/s41586-026-11111-4>)  
   Benjamin Minixhofer, Tyler Murray, Tomasz Limisiewicz, Anna Korhonen, Luke Zettlemoyer, Noah A. Smith, Edoardo M. Ponti, Luca Soldaini, Valentin Hofmann. *Nature*, 2026.
 - [Revisiting Text Ranking in Deep Research.](<https://doi.org/10.1145/3805712.3808557>)  
