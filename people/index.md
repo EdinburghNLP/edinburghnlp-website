@@ -924,6 +924,9 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2021/02/IMG_2049_Tianyi-Li-975x975.jpg
     image: tli.jpg
     homepage: https://teddy-li.github.io/
+  - name: Xue Li
+    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.11.45 PM-3.png
+    image: xli.png
   - name: Matthias Lindemann
     thesis_title: "Enhancing structural inductive biases of sequence-to-sequence models for semantic parsing and beyond"
     thesis_url: https://era.ed.ac.uk/handle/1842/43689
