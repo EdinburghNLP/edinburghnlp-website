@@ -127,9 +127,6 @@ groups:
     image: mli.jpg
     image_source: https://oaimli.github.io/pics/ava.png
     homepage: https://oaimli.github.io/
-  - name: Xue Li
-    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.11.45 PM-3.png
-    image: xli.png
   - name: Louis Mahon
     image: lmahon.jpg
     image_source: https://lou1sm.github.io/louismahonville/headshot.jpg
@@ -171,7 +168,7 @@ groups:
     image: achi.jpg
     homepage: https://alisonhc.github.io/
   - name: Artemis Deligianni
-    details: 'Supervisors: Zachary Horne, Martin Pickering'
+    details: 'Supervisors: Zachary Horne, Martin Pickering, Björn Ross'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.11.45 PM-2.png
     image: adeligianni.png
   - name: Chenxin Diao
@@ -204,6 +201,12 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/xiaotang_profile-975x975.jpg
     image: xdu.jpg
     homepage: https://xiaodu0123.github.io/
+  - name: Mahmoud Fawzi
+    details: 'Supervisors: Walid Magdy, Björn Ross'
+    homepage: https://www.researchgate.net/profile/Mahmoud-Fawzi-3
+  - name: Morgan Frodsham
+    details: 'Supervisors: Björn Ross, Alex Taylor'
+    homepage: https://www.responsiblenlp.org/students/morgan-frodsham/
   - name: Alex Gurung
     details: 'Supervisor: Mirella Lapata'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/profile_pic-scaled-975x975.jpg
@@ -333,7 +336,7 @@ groups:
     image: asanchez.jpeg
     homepage: https://ariadnasc.github.io/
   - name: Nataliya Stepanova
-    details: 'Supervisors: Emily Allaway, Björn Ross, Ivan Titov'
+    details: 'Supervisors: Björn Ross, Emily Allaway, Ivan Titov'
     image: nstepanova.jpg
     homepage: https://smash.inf.ed.ac.uk/author/nataliya-stepanova/
   - name: Alessandra Terranova
@@ -921,6 +924,9 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2021/02/IMG_2049_Tianyi-Li-975x975.jpg
     image: tli.jpg
     homepage: https://teddy-li.github.io/
+  - name: Xue Li
+    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/Screenshot-2024-07-27-at-8.11.45 PM-3.png
+    image: xli.png
   - name: Matthias Lindemann
     thesis_title: "Enhancing structural inductive biases of sequence-to-sequence models for semantic parsing and beyond"
     thesis_url: https://era.ed.ac.uk/handle/1842/43689
