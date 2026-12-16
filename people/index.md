@@ -3,7 +3,7 @@ layout: people
 title: People
 permalink: "/people/"
 groups:
-- title: Faculty
+- title: Academic Staff
   people:
   - name: Emily Allaway
     details: How models understand implicit meaning and reason across dialogue, arguments and interactive fiction.
@@ -105,6 +105,16 @@ groups:
     image: bwebber.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/07/bonnie_webber.jpg
     homepage: https://homepages.inf.ed.ac.uk/bonnie/
+- title: Engineering Staff
+  people:
+  - name: Luna De Ferrari
+    image: ldeferrari.jpg
+    details: Senior Research Engineer
+  - name: Ulrich Germann
+    details: Senior Computing Officer
+    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/new.jpg
+    image: ugermann.jpg
+    homepage: https://ugermann.github.io/
 - title: Research Staff
   people:
   - name: Yousef Alhessi
@@ -1354,13 +1364,6 @@ groups:
     homepage: https://yftah89.github.io/
   - name: Maike Züfle
     homepage: https://ai4lt.iar.kit.edu/team_282.php
-- title: Staff
-  people:
-  - name: Ulrich Germann
-    details: Senior Computing Officer
-    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/new.jpg
-    image: ugermann.jpg
-    homepage: https://ugermann.github.io/
 - title: Honorary Members
   people:
   - name: Alex Lascarides
