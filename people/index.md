@@ -201,6 +201,7 @@ groups:
     details: 'Supervisors: Shay Cohen, Yannis Konstas'
     image_source: https://bollin.inf.ed.ac.uk/img/people/ddimakopoulos.jpg
     image: ddimakopoulos.jpg
+    homepage: https://dgen.github.io/
   - name: Radina Dobreva
     details: 'Supervisor: Lexi Birch'
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/woman.jpg

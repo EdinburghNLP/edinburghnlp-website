@@ -165,6 +165,8 @@ We publish in many of the NLP and AI conferences and journals. Here is a represe
   Ameen Ali Ali, Lior Wolf, Ivan Titov. *Findings of the Association for Computational Linguistics: EACL 2026*, 2026.
 - [Modular Forms.](<https://www.isa-afp.org/entries/Modular_Forms.html>)  
   Manuel Eberl, Anthony Bordg, Lawrence C. Paulson, Wenda Li. *Arch. Formal Proofs*, 2026.
+- [MoRFI: Monotonic Sparse Autoencoder Feature Identification](<https://arxiv.org/abs/2604.26866>)  
+  Dimitris Dimakopoulos, Shay B. Cohen, Ioannis Konstas. *Conference on Language Modeling*, 2026.
 - [Multilingual Retrieval-Augmented Generation for Knowledge-Intensive Question Answering Task](<https://aclanthology.org/2026.findings-eacl.35/>)  
   Leonardo Ranaldi, Barry Haddow, Alexandra Birch. *Findings of the Association for Computational Linguistics: EACL 2026*, 2026.
 - [Natural language processing for geriatric syndromes: a systematic review of methods, applications, and challenges.](<https://doi.org/10.1186/S12911-026-03417-0>)  
