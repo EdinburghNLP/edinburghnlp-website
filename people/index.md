@@ -388,6 +388,13 @@ groups:
   - name: Yufan Zhao
     details: 'Supervisor: Wenda Li'
     homepage: https://wenda302.github.io/people/
+  - name: Katya Taktasheva
+    details: 'Supervisor: Mirella Lapata'
+    image: ktaktasheva.jpg
+  - name: Sophie Fischer
+    details: 'Supervisor: Mirella Lapata'
+    homepage: https://sophiefischer.github.io
+    image: sfischer.jpeg
 - title: Alumni
   people:
   - name: Omri Abend
