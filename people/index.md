@@ -145,6 +145,10 @@ groups:
     image: cmeng.jpg
     image_source: https://chuanmeng.github.io/images/profile.png
     homepage: https://chuanmeng.github.io/
+  - name: Laura Perez-Beltrachini
+    image: lperez-beltrachini.jpg
+    image_source: https://homepages.inf.ed.ac.uk/lperez/images/LauraPerezBeltrachini-s.jpg
+    homepage: https://homepages.inf.ed.ac.uk/lperez/
   - name: Leonardo Ranaldi
     image: lranaldi.jpg
     image_source: https://leonardo-ranaldi.github.io/images/img.jpeg
@@ -1114,10 +1118,6 @@ groups:
     image: tpelsmaeker.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2019/09/man-400x400.jpg
     homepage: https://tom-pelsmaeker.github.io/
-  - name: Laura Perez-Beltrachini
-    image: lperez-beltrachini.jpg
-    image_source: https://homepages.inf.ed.ac.uk/lperez/images/LauraPerezBeltrachini-s.jpg
-    homepage: https://homepages.inf.ed.ac.uk/lperez/
   - name: Jerin Philip
     image: jphilip.jpg
     image_source: https://jerinphilip.github.io/static/images/wee-spoke-bike-repair.jpg
