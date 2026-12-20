@@ -30,16 +30,16 @@ groups:
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/citations-1.jpeg
     image: ttj.jpeg
     homepage: https://tugrulcan.com/
-  - name: Sharon Goldwater
-    details: Computational models of how people learn and process language, including speech variation, sound systems and word structure.
-    image: sgoldwater.jpg
-    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/sgwater_cropped-692x692.jpg
-    homepage: https://homepages.inf.ed.ac.uk/sgwater/
   - name: Kobi Gal
     details: Healthcare and educational applications of NLP, language models for prediction and low-resource settings, and questions of fairness and ethical reasoning.
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/10/galFutures19-1-975x975.jpg
     image: kgal.jpg
     homepage: https://people.inf.ed.ac.uk/Kobi_Gal.html
+  - name: Sharon Goldwater
+    details: Computational models of how people learn and process language, including speech variation, sound systems and word structure.
+    image: sgoldwater.jpg
+    image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/sgwater_cropped-692x692.jpg
+    homepage: https://homepages.inf.ed.ac.uk/sgwater/
   - name: Frank Keller
     details: NLP, visual language understanding and computational approaches to narrative.
     image: fkeller.jpg
@@ -50,16 +50,16 @@ groups:
     image: mlapata.jpg
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2017/06/mirella_lapata.jpg
     homepage: https://homepages.inf.ed.ac.uk/mlap/
-  - name: Adam Lopez
-    image: alopez.jpg
-    image_source: https://people.cs.georgetown.edu/nschneid/p/amr2dep-slides.pdf#page=1
-    details: NLP and machine learning, with an interest in fairness, transparency, accountability and ethics.
-    homepage: https://alopez.github.io/
   - name: Wenda Li
     details: Machine learning for interactive theorem proving, automated reasoning, neuro-symbolic methods and AI for mathematics.
     image_source: https://edinburghnlp.inf.ed.ac.uk/wp-content/uploads/2024/07/vXpvDQGT-764x764.jpeg
     image: wli.jpeg
     homepage: https://wenda302.github.io/
+  - name: Adam Lopez
+    image: alopez.jpg
+    image_source: https://people.cs.georgetown.edu/nschneid/p/amr2dep-slides.pdf#page=1
+    details: NLP and machine learning, with an interest in fairness, transparency, accountability and ethics.
+    homepage: https://alopez.github.io/
   - name: Walid Magdy
     details: Information retrieval, social computing, mining social media data and Arabic NLP.
     image: wmagdy.png
